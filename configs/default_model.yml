@@ -1,0 +1,18 @@
+model_specification:
+  d_model: 1280
+  n_layer: 32
+  n_head: 16
+  d_state: 128
+  vocab_size: 50257
+  block_size: 524288
+  segment_size: 2048
+  compression_ratio: 64
+  chunk_size: 4096       
+
+training_specification:
+  batch_size: 1
+  accumulation_steps: 16
+  learning_rate: 1.0e-4
+  weight_decay: 0.1
+  precision: "bfloat16"
+  use_gradient_checkpointing: true
